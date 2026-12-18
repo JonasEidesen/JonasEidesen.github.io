@@ -1,0 +1,3 @@
+[submodule "themes/tkwa"]
+	path = themes/tkwa
+	url = https://github.com/tvanicraath/hugo-theme-tkwa.git
