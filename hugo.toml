@@ -1,0 +1,40 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Jonas Eidesen'
+theme = "tkwa"
+enableRobotsTXT = true
+
+[minify]
+  minifyOutput = true
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [['\[', '\]'], ['$$', '$$']]
+      inline = [['\(', '\)'], ['$', '$']]
+
+[params]
+  description = "Research associate in operator algebras, Newcastle University"
+  profileImage = "images/portrait.png"
+  profileImageSize = 300
+  inlineCSS = false
+  showAttribution = false
+  search = false
+
+[[menu.main]]
+  identifier = "publications"
+  name = "Publications"
+  url = "/publications/"
+  weight = 1
+
+[[menu.main]]
+  identifier = "notes"
+  name = "Notes"
+  url = "/notes/"
+  weight = 2
