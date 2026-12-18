@@ -9,5 +9,5 @@ description = ""
 
 ## Preprints
 - A. Austad and J. Eidesen *A Quantum Metric Approach to Stabilizer Codes* (2026). [[arXiv]](https://arxiv.org/abs/2611.19453)
-- A. Austad, E. B\'{e}dos, J. Eidesen, N. S. Larsen, and T. Omland, *Metrics on completely positive maps via noncommutative geometry* (2026). [[arXiv]](https://arxiv.org/abs/2512.10842)
+- A. Austad, E. Bédos, J. Eidesen, N. S. Larsen, and T. Omland, *Metrics on completely positive maps via noncommutative geometry* (2026). [[arXiv]](https://arxiv.org/abs/2512.10842)
 - J. Eidesen, *Projective error models: Stabilizer codes, Clifford codes, and weak stabilizer codes* (2026). [[arXiv]](https://arxiv.org/abs/2506.01843)
